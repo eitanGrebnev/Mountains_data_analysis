@@ -1,0 +1,31 @@
+public class Mountains_Tester {
+
+    public static void main(String[] args) {
+        testMountains();
+        testMountainsCleaner();
+    }
+
+    private static void testMountains() 
+    {
+        System.out.println("Testing Mountains class:");
+
+        //Test valid mountain
+        Mountains validMountain = new Mountains("Country", "Mountain", "Mount Everest", 86.925, 27.9881, 8848.86);
+        System.out.println("Is valid mountain valid? " + validMountain.isValid());
+
+        //Test invalid type
+        Mountains invalidTypeMountain = new Mountains("Country", "InvalidType", "Mount Invalid", 0, 0, 0);
+        System.out.println("Is invalid type mountain valid? " + invalidTypeMountain.isValid());
+
+    }
+
+    private static void testMountainsCleaner() {
+        System.out.println("\nTesting Mountains_cleaner class:");
+
+        // Create a sample input file for testing
+
+        // Run the cleaner
+        mountains_cleaner.main(new String[]{});
+
+    }
+}
